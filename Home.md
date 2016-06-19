@@ -1,6 +1,6 @@
 # Welcome to the MC-Prefab wiki!
 
-!(images/PrefabBanner.png)
+![The Banner](images/PrefabBanner.png)
 
 Welcome to the Prefab wiki! This mod provides ways of creating pre-fabricated buildings and other structures.
 
