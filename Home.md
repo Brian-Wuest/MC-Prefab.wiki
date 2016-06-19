@@ -1,5 +1,11 @@
 # Welcome to the MC-Prefab wiki!
 
+Welcome to the Prefab wiki! This mod provides ways of creating pre-fabricated buildings and other structures.
+
+Mod requires Forge to be installed.
+
+The mod has the following blocks and items:
+
 ## Items
 
 1. Starting House
