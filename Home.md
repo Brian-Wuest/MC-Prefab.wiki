@@ -2,16 +2,16 @@
 
 ## Items
 
-1 Starting House
+1. Starting House
 
 ## Blocks
 
-1 Compressed Stone
+1. Compressed Stone
 
-1 Double Compressed Stone
+2. Double Compressed Stone
 
-1 Triple Compressed Stone
+3. Triple Compressed Stone
 
-1 Compressed Glowstone
+4. Compressed Glowstone
 
-1 Double Compressed Glowstone
+5. Double Compressed Glowstone
