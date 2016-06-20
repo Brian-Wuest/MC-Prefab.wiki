@@ -10,7 +10,7 @@ The mod has the following blocks and items:
 
 ## Items
 
-1. Starting House
+1. [[Starting House|Starting House]]
 
 ## Blocks
 
