@@ -14,12 +14,12 @@ The mod has the following blocks and items:
 
 ## Blocks
 
-1. Compressed Stone
+1. [[Compressed Stone|Compressed Stone]]
 
-2. Double Compressed Stone
+2. [[Double Compressed Stone|Double Compressed Stone]]
 
-3. Triple Compressed Stone
+3. [[Triple Compressed Stone|Triple Compressed Stone]]
 
-4. Compressed Glowstone
+4. [[Compressed Glowstone|Compressed Glowstone]]
 
-5. Double Compressed Glowstone
+5. [[Double Compressed Glowstone|Double Compressed Glowstone]]
