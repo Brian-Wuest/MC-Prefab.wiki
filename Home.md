@@ -8,7 +8,7 @@ Mod requires Forge to be installed.
 
 The mod has the following blocks and items:
 
-## Items
+## [[Items|Items]]
 
 1. [[Starting House|Starting House]]
 1. [[Warehouse|Warehouse]]
