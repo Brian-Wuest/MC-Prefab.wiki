@@ -1,10 +1,10 @@
 ## [[Home]]
 
-## [[Items]]
+## Items
 1. [[Starting House|Starting House]]
 1. [[Warehouse|Warehouse]]
 
-## [[Blocks|Blocks]]
+## Blocks|Blocks
 
 1. [[Compressed Stone|Compressed Stone]]
 1. [[Double Compressed Stone|Double Compressed Stone]]
