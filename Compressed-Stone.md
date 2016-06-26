@@ -1,4 +1,4 @@
-# General Information.
+# General Information
 This is a block which is a storage block for smooth stone. This is the first tier of compressed stone added by this mod. Currently this block is not used in any of the recipes for the structures.
 
 ![Block Placed In The World](images/CompressedStone.png)
