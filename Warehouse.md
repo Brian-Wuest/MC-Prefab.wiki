@@ -17,3 +17,16 @@ The structure which is generated has the dimensions of 16 blocks high, 16 blocks
 The item configuration is very straightforward and can be seen below.
 
 ![Item Config](images/WarehouseGui.png)
+
+# Crafting
+The recipe for this item is very complex.
+You will need the following:
+4 Double Compressed Stone
+2 Double Compressed Glowstone
+1 Triple Compressed Glowstone
+1 Compressed Chest
+
+![Item Config](images/WareHouseCrafting.png)
+
+# Structure Pictures
+This section contains various screen shots of the warehouse.
