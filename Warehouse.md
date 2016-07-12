@@ -1,5 +1,3 @@
-# Warning - This building has not yet been added to the mod and any information here is subject to change.
-
 # General Information
 This is a pre-made structure with a complex recipe and is intended for a middle to late game storage building. There are 2 variants. The first is a basic storage and crafting building. It has a total of 24 double chests and about 16 Furnaces and Crafting tables. The second is a more advanced (an expensive) version where it also includes multiple brewing stations and enchanting tables.
 
