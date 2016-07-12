@@ -16,7 +16,7 @@ The structure which is generated has the dimensions of 16 blocks high, 16 blocks
 # Item Configuration
 The item configuration is very straightforward and can be seen below.
 
-![Item Config](images/WarehouseGui.png)
+![Item Config](images/WarehouseGuiNew.png)
 
 # Crafting
 The recipe for this item is very complex.
