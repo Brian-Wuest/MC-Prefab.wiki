@@ -31,3 +31,25 @@ You will need the following:
 # Structure Pictures
 This section contains various screen shots of the warehouse.
 The house generated uses the default "cyan" stained glass color.
+
+## Outside
+This is the outside of the structure. 
+**Note:** These are iron doors which means you need to provide your own levers, buttons or pressure pads.
+
+![Item Config](images/WareHouseOutside.png)
+
+## First Floor
+Here are various pictures of the first floor.
+![Item Config](images/WareHouseFloor1-1.png)
+![Item Config](images/WareHouseFloor1-2.png)
+
+## Basement
+Here are various pictures of the basement.
+![Item Config](images/WareHouseFloor0-1.png)
+![Item Config](images/WareHouseFloor0-2.png)
+
+## Second Floor
+Here are various pictures of the second floor.
+![Item Config](images/WareHouseFloor2-1.png)
+
+
