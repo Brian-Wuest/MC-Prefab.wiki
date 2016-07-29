@@ -13,7 +13,7 @@ The recipe for this item is very simple.
 You will need the following:
 **Coming soon!**
 
-![Item Crafting](images/ChickenCoopGui.png)
+![Item Crafting](images/ChickenCoopCrafting.png)
 
 # Structure Pictures
 This section contains various screen shots of the Chicken Coop.
