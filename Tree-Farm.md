@@ -13,7 +13,7 @@ The recipe for this item can take some time to gather as you need to get glowsto
 You will need the following:
 **Coming soon!**
 
-![Item Crafting](images/ChickenCoopCrafting.png)
+![Item Crafting](images/TreeFarmCrafting.png)
 
 # Structure Pictures
 This section contains various screen shots of the Tree Farm.
