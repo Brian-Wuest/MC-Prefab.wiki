@@ -11,7 +11,6 @@ The item configuration is very straightforward and can be seen below.
 # Crafting
 The recipe for this item can take some time to gather as you need to get glowstone but otherwise is pretty easy.
 You will need the following:
-**Coming soon!**
 
 ![Item Crafting](images/ProduceFarmCrafting.png)
 
