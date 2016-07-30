@@ -18,4 +18,4 @@ You will need the following:
 # Structure Pictures
 This section contains various screen shots of the Produce Farm.
 
-![Tree Park Aerial](images/FishPondAerial.png)
+![Fish Pond Aerial](images/FishPondAerial.png)
