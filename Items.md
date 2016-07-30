@@ -6,3 +6,4 @@
 1. [[Produce Farm]]
 1. [[Pile of Bricks]]
 1. [[Pallet of Bricks]]
+1. [[Fish Pond]]
