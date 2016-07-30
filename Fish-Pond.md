@@ -11,7 +11,6 @@ The item configuration is very straightforward and can be seen below.
 # Crafting
 The recipe for this item is very easy and should be obtainable early in the game.
 You will need the following:
-**Coming soon!**
 
 ![Item Crafting](images/FishPondCrafting.png)
 
