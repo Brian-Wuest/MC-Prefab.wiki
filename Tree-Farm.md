@@ -17,3 +17,5 @@ You will need the following:
 
 # Structure Pictures
 This section contains various screen shots of the Tree Farm.
+
+![Tree Park Aerial](images/TreeParkAerial.png)
