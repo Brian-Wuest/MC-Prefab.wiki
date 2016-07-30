@@ -11,6 +11,5 @@ The item configuration is very straightforward and can be seen below.
 # Crafting
 The recipe for this item is very simple.
 You will need the following:
-**Coming soon!**
 
 ![Item Crafting](images/ChickenCoopCrafting.png)
