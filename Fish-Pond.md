@@ -9,13 +9,13 @@ The item configuration is very straightforward and can be seen below.
 ![Item Config](images/FishPondGui.png)
 
 # Crafting
-The recipe for this item can take some time to gather as you need to get glowstone but otherwise is pretty easy.
+The recipe for this item is very easy and should be obtainable early in the game.
 You will need the following:
 **Coming soon!**
 
 ![Item Crafting](images/FishPondCrafting.png)
 
 # Structure Pictures
-This section contains various screen shots of the Produce Farm.
+This section contains various screen shots of the Fish Pond.
 
 ![Fish Pond Aerial](images/FishPondAerial.png)
