@@ -9,7 +9,7 @@ The structure which is generated has the dimensions of 16 blocks high, 16 blocks
     1. This is the second storage floor, just like the basement there are multiple chests, furnaces and crafting tables here.
 3. The second floor
     1. In the basic version there is nothing in this floor so it's up to the player to decorate or add other blocks/machines.
-    2. In the advanced version there are brewing stations, enchanting tables and paintings all around this floor.
+    2. In the advanced version there are brewing stations and fully upgraded enchanting tables.
 
 # Item Configuration
 The item configuration is very straightforward and can be seen below.
