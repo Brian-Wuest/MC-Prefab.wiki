@@ -10,6 +10,7 @@
 1. [[Pile of Bricks]]
 1. [[Pallet of Bricks]]
 1. [[Fish Pond]]
+1. [[Monster Masher]]
 
 ## [[Blocks]]
 
