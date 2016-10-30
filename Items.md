@@ -8,3 +8,4 @@
 1. [[Pallet of Bricks]]
 1. [[Fish Pond]]
 1. [[Monster Masher]]
+1. [[Nether Gate]]
