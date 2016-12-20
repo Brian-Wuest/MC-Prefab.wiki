@@ -4,6 +4,7 @@ This is a pre-made structure with a fairly expensive recipe for an effective mon
 This structure has 3 floors. The first floor is where the monsters drop into and where there is storage for all of the monster drops. 
 
 The second floor is where the redstone circuit is set up. The player has no direct access to this floor.
+
 The third floor is where the monsters are spawned, just like the second floor, the player has no direct access to this floor.
 
 # Item Configuration
@@ -14,14 +15,14 @@ The item configuration is very straightforward and can be seen below.
 # Crafting
 The recipe for this item is fairly expensive and should be obtainable late in the game.
 You will need the following:
-1 - Redstone Block
-1 - Zombie Head
-1 - Skeleton Head
-2 - Iron Gates
-1 - Double Compressed Glowstone
-1 - Double Compressed Stone
-1 - Triple Compressed Stone
-1 - Compressed Chest
+- 1 - Redstone Block
+- 1 - Zombie Head
+- 1 - Skeleton Head
+- 2 - Iron Gates
+- 1 - Double Compressed Glowstone
+- 1 - Double Compressed Stone
+- 1 - Triple Compressed Stone
+- 1 - Compressed Chest
 
 ![Item Crafting](images/MonsterMasherCrafting.png)
 
