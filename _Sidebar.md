@@ -12,6 +12,9 @@
 1. [[Fish Pond]]
 1. [[Monster Masher]]
 1. [[Nether Gate]]
+1. [[Advanced Chicken Coop]]
+1. [[Advanced Horse Stable]]
+1. [[Barn]]
 
 ## [[Blocks]]
 
