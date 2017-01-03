@@ -27,3 +27,5 @@
 1. [[Triple Compressed Stone|Triple Compressed Stone]]
 1. [[Compressed Glowstone|Compressed Glowstone]]
 1. [[Double Compressed Glowstone|Double Compressed Glowstone]]
+1. [[Compressed Dirt]]
+1. [[Double Compressed Dirt]]
