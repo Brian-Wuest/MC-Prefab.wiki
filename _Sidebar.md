@@ -1,6 +1,6 @@
 ## [[Home]]
 
-## [[Structures]]
+## Structures
 1. [[Starting House|Starting House]]
 1. [[Warehouse|Warehouse]]
 1. [[Chicken Coop]]
@@ -14,13 +14,13 @@
 1. [[Advanced Horse Stable]]
 1. [[Barn]]
 
-## [[Items]]
+## Items
 1. [[Compressed Chest|Compressed Chest]]
 1. [[Pile of Bricks]]
 1. [[Pallet of Bricks]]
 1. [[Bundle of Timber]]
 
-## [[Blocks]]
+## Blocks
 
 1. [[Compressed Stone|Compressed Stone]]
 1. [[Double Compressed Stone|Double Compressed Stone]]
