@@ -18,7 +18,7 @@ You will need the following:
 ![Item Crafting](images/AdvancedChickenCoopCrafting.png)
 
 # Structure Pictures
-This section contains an in-game screen shot of the Horse Stable.
+This section contains some in-game screen shot of the Advanced Chicken Coop.
 
 ![Advanced Chicken Coop Aerial](images/AdvancedChickenCoopAerial.png)
 ![Advanced Chicken Coop Interior](images/AdvancedChickenCoopInterior.png)
