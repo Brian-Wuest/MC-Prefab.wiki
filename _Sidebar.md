@@ -13,6 +13,7 @@
 1. [[Advanced Chicken Coop]]
 1. [[Advanced Horse Stable]]
 1. [[Barn]]
+1. [[Instant Bridge]]
 
 ## Items
 1. [[Compressed Chest|Compressed Chest]]
