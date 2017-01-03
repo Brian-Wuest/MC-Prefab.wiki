@@ -10,3 +10,4 @@ This block can also be obtained by putting a **[[Double Compressed Dirt]]** bloc
 
 ![Item Crafting](images/DoubleCompressedDirtToCompressedDirt.png)
 
+The player decompress this block back down to Vanilla Dirt by placing the block in a crafting grid.
