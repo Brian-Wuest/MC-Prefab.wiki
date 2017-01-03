@@ -1,7 +1,7 @@
 # General Information
 This is a pre-made structure for making a building with 4 stalls for horses. Perfect for server play.
 
-Unlike the original horse stable, there is to redstone mechanisms for entryway for the horse stall. It's just a pair spruce of doors. Horses cannot fit through a 1 block opening so you can still keep a single door open if need be.
+Unlike the original horse stable, there is no redstone mechanisms for entryway for the horse stall. It's just a pair spruce of doors. Horses cannot fit through a 1 block opening so you can still keep a single door open if need be.
 
 # Item Configuration
 The item configuration is very straightforward and can be seen below.
