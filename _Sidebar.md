@@ -1,14 +1,11 @@
 ## [[Home]]
 
-## [[Items]]
+## [[Structures]]
 1. [[Starting House|Starting House]]
 1. [[Warehouse|Warehouse]]
-1. [[Compressed Chest|Compressed Chest]]
 1. [[Chicken Coop]]
 1. [[Tree Farm]]
 1. [[Produce Farm]]
-1. [[Pile of Bricks]]
-1. [[Pallet of Bricks]]
 1. [[Fish Pond]]
 1. [[Monster Masher]]
 1. [[Horse Stable]]
@@ -16,6 +13,12 @@
 1. [[Advanced Chicken Coop]]
 1. [[Advanced Horse Stable]]
 1. [[Barn]]
+
+## [[Items]]
+1. [[Compressed Chest|Compressed Chest]]
+1. [[Pile of Bricks]]
+1. [[Pallet of Bricks]]
+1. [[Bundle of Timber]]
 
 ## [[Blocks]]
 
