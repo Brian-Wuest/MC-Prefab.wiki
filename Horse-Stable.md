@@ -1,5 +1,5 @@
 # General Information
-This is a pre-made structure with a fairly cheap recipe for place to keep your horse or donkey/mule.
+This is a pre-made structure with a fairly cheap recipe for a place to keep your horse or donkey/mule.
 
 The structure has a button to lower the gate and the opening is wide enough to get a horse through. 
 
