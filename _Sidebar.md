@@ -14,12 +14,15 @@
 1. [[Advanced Horse Stable]]
 1. [[Barn]]
 1. [[Instant Bridge]]
+1. [[Machinery Tower]]
 
 ## Items
 1. [[Compressed Chest|Compressed Chest]]
 1. [[Pile of Bricks]]
 1. [[Pallet of Bricks]]
 1. [[Bundle of Timber]]
+1. [[String of Lanterns]]
+1. [[Coil of Lanterns]]
 
 ## Blocks
 
@@ -30,6 +33,7 @@
 1. [[Double Compressed Glowstone|Double Compressed Glowstone]]
 1. [[Compressed Dirt]]
 1. [[Double Compressed Dirt]]
+1. [[Paper Lantern]]
 
 ## For Modders
 
