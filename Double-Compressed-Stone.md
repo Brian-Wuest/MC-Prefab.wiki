@@ -1,5 +1,5 @@
 # General Information
-This is a block which is a storage block for Compressed Stone. This is the second tier of compressed stone added by this mod. Currently this block is used in the recipe for the warehosue.
+This is a block which is a storage block for Compressed Stone. This is the second tier of compressed stone added by this mod.
 
 ![Double Compressed Stone in World](images/DoubleCompressedStone.png)
 
