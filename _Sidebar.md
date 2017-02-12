@@ -15,6 +15,9 @@
 1. [[Barn]]
 1. [[Instant Bridge]]
 1. [[Machinery Tower]]
+1. [[Defense Bunker]]
+1. [[Villager Houses]]
+1. [[Mineshaft Entrance]]
 
 ## Items
 1. [[Compressed Chest|Compressed Chest]]
@@ -34,6 +37,8 @@
 1. [[Compressed Dirt]]
 1. [[Double Compressed Dirt]]
 1. [[Paper Lantern]]
+1. [[Compressed Obsidian]]
+1. [[Double Compressed Obsidian]]
 
 ## For Modders
 
