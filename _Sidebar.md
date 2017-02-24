@@ -18,6 +18,7 @@
 1. [[Defense Bunker]]
 1. [[Villager Houses]]
 1. [[Mineshaft Entrance]]
+1. [[Ender Gateway]]
 
 ## Items
 1. [[Compressed Chest|Compressed Chest]]
@@ -39,6 +40,8 @@
 1. [[Paper Lantern]]
 1. [[Compressed Obsidian]]
 1. [[Double Compressed Obsidian]]
+1. [[Phasic Block]]
+1. [[Boundary Block]]
 
 ## For Modders
 
