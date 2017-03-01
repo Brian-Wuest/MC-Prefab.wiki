@@ -1,5 +1,5 @@
 # General Information
-This is a pre-made structure for making a building with a blank space which is perfect for setting up a series of machines provided by other mods. This can also be a blank canvas for your house..
+This is a pre-made structure for making a building with a blank space which is perfect for setting up a series of machines provided by other mods. This can also be a blank canvas for your house.
 
 The roof is completely lite and has cobblestone walls so you don't fall off and there is a skylight to the first floor for blocks which need sunlight.
 
@@ -21,7 +21,7 @@ You will need the following:
 ![Item Crafting](images/MachineryTowerCrafting.png)
 
 # Structure Pictures
-This section contains some in-game screen shots of the Barn.
+This section contains some in-game screen shots of the Machinery Tower.
 
 ![Machinery Tower Interior 1](images/MachineryTowerInterior1.png)
 ![Machinery Tower Interior 2](images/MachineryTowerInterior2.png)
