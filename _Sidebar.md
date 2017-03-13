@@ -19,6 +19,7 @@
 1. [[Villager Houses]]
 1. [[Mineshaft Entrance]]
 1. [[Ender Gateway]]
+1. [[Aqua Base]]
 
 ## Items
 1. [[Compressed Chest|Compressed Chest]]
