@@ -15,7 +15,7 @@ You will need the following:
 - 1 - **Bed**
 - 2 - **Iron Pickaxe**
 - 2 - **[[Compressed Stone]]**
-- 4 - **[[String of Lanterns]]**
+- 4 - **[[Bundle of Timber]]**
 
 ![Item Crafting](images/Mineshaft_Entrance_Crafting.png)
 
