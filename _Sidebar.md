@@ -20,6 +20,7 @@
 1. [[Mineshaft Entrance]]
 1. [[Ender Gateway]]
 1. [[Aqua Base]]
+1. [[Grassy Plain]]
 
 ## Items
 1. [[Compressed Chest|Compressed Chest]]
