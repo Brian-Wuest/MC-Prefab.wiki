@@ -21,6 +21,8 @@
 1. [[Ender Gateway]]
 1. [[Aqua Base]]
 1. [[Grassy Plain]]
+1. [[Magic Temple]]
+1. [[Greenhouse]]
 
 ## Items
 1. [[Compressed Chest|Compressed Chest]]
