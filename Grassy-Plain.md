@@ -18,6 +18,6 @@ You will need the following:
 # Structure Pictures
 This section contains some in-game screen shots of the Grassy Plain.
 
-**Aqua Base Exterior:**
+**Grassy Plain Exterior:**
 **Note:** The white border is NOT included. There is just there to show scale.
-![Aqua Base Exterior](images/grassy_plain_exterior.png)
+![Grassy Plain Exterior](images/grassy_plain_exterior.png)
