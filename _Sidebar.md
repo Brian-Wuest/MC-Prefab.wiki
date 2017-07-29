@@ -46,6 +46,14 @@
 1. [[Double Compressed Obsidian]]
 1. [[Phasic Block]]
 1. [[Boundary Block]]
+1. [[Andesite Steps]]
+1. [[Diorite Steps]]
+1. [[Granite Steps]]
+1. [[Glass Steps]]
+1. [[Andesite Slabs]]
+1. [[Diorite Slabs]]
+1. [[Granite Slabs]]
+1. [[Glass Slabs]]
 
 ## For Modders
 
