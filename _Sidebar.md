@@ -23,6 +23,7 @@
 1. [[Grassy Plain]]
 1. [[Magic Temple]]
 1. [[Greenhouse]]
+1. [[Moderate House]]
 
 ## Items
 1. [[Compressed Chest|Compressed Chest]]
