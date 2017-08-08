@@ -1,7 +1,7 @@
 # General Information
 This is a pre-made structure for making a moderately sized house. It is an upgrade to the [[Starting House]] and has a larger farm, a larger main building and has enough room for a moderate area for trees.
 
-This item may also be given instead of the starting house through the configuration.
+This item may also be given instead of the [[Starting House]] when a player joins the world. This is set in the configuration.
 
 # Item Configuration
 The item configuration is very straightforward and can be seen below.
