@@ -6,4 +6,7 @@ This block is crafted by filling up a crafting table grid (3x3 grid) with **[[Co
 
 ![Item Crafting](images/DoubleCompressedDirtCrafting.png)
 
+# Ore Dictionary
+This block has a name of: compressedDirt2
+
 This block can also be broken down into 9 blocks of **[[Compressed Dirt]]** when placed in a crafting grid.
