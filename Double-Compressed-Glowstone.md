@@ -5,6 +5,9 @@ This is a block which is a storage block for Compressed Glowstone. This is the s
 
 ![Block in World](images/DoubleCompressedGlowstone.png)
 
+# Ore Dictionary
+This block has a name of: compressedGlowstone2
+
 # Recipes
 This block is created by a full crafting grid (3x3) of Compressed Glowstone. There is a reversal recipe to turn 1 piece of Double Compressed Glowstone back to 9 Compressed Glowstone.
 
