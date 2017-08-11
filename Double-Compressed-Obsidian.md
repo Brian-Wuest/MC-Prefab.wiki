@@ -6,6 +6,9 @@ This is a block which is a storage block for Compressed Obsidian. This is the se
 # Recipes
 This block is created by a full crafting grid (3x3) of Compressed Obsidian. There is a reversal recipe to turn 1 piece of Double Compressed Obsidian back to 9 Compressed Obsidian.
 
+# Ore Dictionary
+This block has a name of: compressedObsidian2
+
 ## Compressed Obsidian to Double Compressed Obsidian
 ![Compressed Stone to Double Compressed Stone](images/Double_Compressed_Obsidian_Crafting.png)
 
