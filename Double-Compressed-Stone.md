@@ -6,6 +6,9 @@ This is a block which is a storage block for Compressed Stone. This is the secon
 # Recipes
 This block is created by a full crafting grid (3x3) of Compressed Stone. There is a reversal recipe to turn 1 piece of Double Compressed Stone back to 9 Compressed Stone.
 
+# Ore Dictionary
+This block has a name of: compressedStone2
+
 ## Compressed Stone to Double Compressed Stone
 ![Compressed Stone to Double Compressed Stone](images/CompressedStoneToDoubleCompressedStone.png)
 
