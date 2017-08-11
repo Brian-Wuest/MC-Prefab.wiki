@@ -6,6 +6,9 @@ This is a block which is a storage block for smooth stone. This is the first tie
 # Recipes
 This block is created by a full crafting grid (3x3) of stone. There is a reversal recipe to turn 1 piece of Compressed Stone back to 9 Stone.
 
+# Ore Dictionary
+This block has a name of: compressedStone1
+
 ## Stone To Compressed Stone
 ![Stone To Compressed Stone](images/StoneToCompressedStone.png)
 
