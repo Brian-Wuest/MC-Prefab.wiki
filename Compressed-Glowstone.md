@@ -5,6 +5,9 @@ This is a block which is a storage block for Glowstone. This is the first tier o
 
 ![Placed in World](images/CompressedGlowstone.png)
 
+# Ore Dictionary
+This block has a name of: compressedGlowstone1
+
 # Recipes
 This block is created by a full crafting grid (3x3) of Glowstone. There is a reversal recipe to turn 1 piece of Compressed Glowstone back to 9 Glowstone.
 
