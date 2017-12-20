@@ -31,7 +31,8 @@ The reason that this is needed is because they are all the same item. The only d
 
 Here is an example of what the recipe json looks like for the advanced chicken coop. The important part is the "structureEnumName" value as that will determine which texture to show to the user and which building to create and show in the GUI.
 
-`{
+```javascript
+{
     "conditions": [
         {
             "type": "prefab:config_recipe",
@@ -63,4 +64,5 @@ Here is an example of what the recipe json looks like for the advanced chicken c
         },
         "count": 1
     }
-}`
+}
+```
