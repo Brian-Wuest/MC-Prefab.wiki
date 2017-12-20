@@ -60,3 +60,6 @@
 
 1. [[Anti-Griefing]]
 1. [[Code Documentation]]
+
+## For ModPack Devs
+1.  [[Blueprint NBT]]
