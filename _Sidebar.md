@@ -30,6 +30,8 @@
 1. [[Pile of Bricks]]
 1. [[Pallet of Bricks]]
 1. [[Bundle of Timber]]
+1. [[Heap of Timber]]
+1. [[Ton of Timber]]
 1. [[String of Lanterns]]
 1. [[Coil of Lanterns]]
 
@@ -47,13 +49,7 @@
 1. [[Double Compressed Obsidian]]
 1. [[Phasic Block]]
 1. [[Boundary Block]]
-1. [[Andesite Steps]]
-1. [[Diorite Steps]]
-1. [[Granite Steps]]
 1. [[Glass Steps]]
-1. [[Andesite Slabs]]
-1. [[Diorite Slabs]]
-1. [[Granite Slabs]]
 1. [[Glass Slabs]]
 
 ## For Modders

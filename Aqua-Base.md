@@ -21,6 +21,11 @@ You will need the following:
 
 ![Item Crafting](images/Aqua_Base_Crafting.png)
 
+## Advanced Recipe
+This recipe is similar to the regular one but has more expensive options but provided a building with some great additions.
+
+![Item Crafting](images/advanced_aqua_base_recipe.png)
+
 # Structure Pictures
 This section contains some in-game screen shots of the Aqua Base.
 
