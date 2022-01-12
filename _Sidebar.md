@@ -3,7 +3,6 @@
 ## Structures
 1. [[Starting House|Starting House]]
 1. [[Warehouse|Warehouse]]
-1. [[Chicken Coop]]
 1. [[Tree Farm]]
 1. [[Produce Farm]]
 1. [[Fish Pond]]
