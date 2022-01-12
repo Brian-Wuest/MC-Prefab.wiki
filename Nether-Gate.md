@@ -18,6 +18,8 @@ You will need the following:
 ![Item Crafting](images/NetherGateCrafting.png)
 
 # Structure Pictures
-This section contains a screen shot of the Nether Gate when it's generated in the world.
+This section contains a screen shots of the Nether Gate.
 
-![Monster Masher Aerial](images/NetherGateAerial.png)
+![Monster Masher - Skull](images/nether_gate_skull.png)
+
+![Monster Masher - Tree](images/nether_gate_tree.png)

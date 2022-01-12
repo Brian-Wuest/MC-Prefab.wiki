@@ -3,7 +3,7 @@ This is a pre-made structure for making a building with a pre-made (but not lite
 
 This building is designed to resemble the ender-dragon egg and contains some unique blocks specifically designed for this building.
 
-The building has 2 entrances at halfway up the building. They are textured to look like the black-clay blocks but have a fractured look to them. These are the **[[Phasic Block]]** and can be right-clicked to phase out and allow entrance into the building. Inside there is an open space containing the ender-portal. 
+The building has 4 entrances at halfway up the building. They are textured to look like the black-clay blocks but have a fractured look to them. These are the **[[Phasic Block]]** and can be right-clicked to phase out and allow entrance into the building. Inside there is an open space containing the ender-portal. 
 
 The area surrounding the ender-portal is completely open air and contains the second custom block, the **[[Boundary Block]]**. This block is completely invisible and cannot be interacted with by the user. However the player can walk on it unlike the **[[Phasic Block]]**.
 

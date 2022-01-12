@@ -20,7 +20,29 @@ You will need the following:
 This section contains some in-game screen shots of the Moderate House.
 
 **Spruce Exterior:**
-![Spruce Exterior](images/moderate_house_spruce_exterior.png)
 
-**Acacia Exteriror:**
-![Acacia Exteriror](images/moderate_house_acacia_exterior.png)
+![Spruce Exterior](images/moderate_house_spruce.png)
+
+**Acacia:**
+
+![Acacia](images/moderate_house_acacia.png)
+
+**Earthen:**
+
+![Earthen](images/moderate_house_earthen.png)
+
+ **Jungle:**
+
+![Jungle](images/moderate_house_jungle.png)
+
+**Mountain:**
+
+![Mountain](images/moderate_house_mountain.png)
+
+**Nether Exteriror:**
+
+![Nether](images/moderate_house_nether.png)
+
+**Acacia 2:**
+
+![Acacia 2](images/moderate_house_acacia_2.png)

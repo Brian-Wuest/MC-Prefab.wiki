@@ -24,6 +24,18 @@
 1. [[Magic Temple]]
 1. [[Greenhouse]]
 1. [[Moderate House]]
+1. [[Bulldozer]]
+1. [[Watchtower]]
+1. [[Welcome Center]]
+1. [[Jail]]
+1. [[Ski Lodge]]
+1. [[Windmill]]
+1. [[Town Hall]]
+1. [[Workshop]]
+1. [[Starter Farm]]
+1. [[Moderate Farm]]
+1. [[Advanced Farm]]
+1. [[Modern Buildings]]
 
 ## Items
 1. [[Compressed Chest|Compressed Chest]]
@@ -55,7 +67,3 @@
 ## For Modders
 
 1. [[Anti-Griefing]]
-1. [[Code Documentation]]
-
-## For ModPack Devs
-1.  [[Blueprint NBT]]
