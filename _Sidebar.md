@@ -45,6 +45,10 @@
 1. [[Ton of Timber]]
 1. [[String of Lanterns]]
 1. [[Coil of Lanterns]]
+1. [[Swift Blades]]
+1. [[Sickles]]
+1. [[Warehouse Upgrade]]
+1. [[Food Storage]]
 
 ## Blocks
 
