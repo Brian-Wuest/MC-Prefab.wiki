@@ -57,6 +57,8 @@
 1. [[Boundary Block]]
 1. [[Glass Steps]]
 1. [[Glass Slabs]]
+1. [[New Grass Blocks]]
+1. [[New Dirt Blocks]]
 
 ## For Modders
 
