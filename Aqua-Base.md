@@ -20,7 +20,7 @@ You will need the following:
 - 2 - **[[Triple Compressed Stone]]**
 - 1 - **[[Coil of Lanterns]]**
 
-![Item Crafting](images/Aqua_Base_Crafting.png)
+![Item Crafting](images/aqua_base_recipe.png)
 
 ## Advanced Recipe
 This recipe is similar to the regular one but has more expensive options but provided a building with some great additions.
