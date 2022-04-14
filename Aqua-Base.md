@@ -16,7 +16,8 @@ You will need the following:
 
 - 3 - **Glass**
 - 1 - **Sea Lantern**
-- 4 - **[[Double Compressed Stone]]**
+- 2 - **[[Compressed Stone]]**
+- 2 - **[[Triple Compressed Stone]]**
 - 1 - **[[Coil of Lanterns]]**
 
 ![Item Crafting](images/Aqua_Base_Crafting.png)
