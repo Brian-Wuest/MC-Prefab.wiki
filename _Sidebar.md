@@ -63,3 +63,7 @@
 ## For Modders
 
 1. [[Anti-Griefing]]
+
+## Configuration Option Details
+
+1. [[Configuration Options]]
