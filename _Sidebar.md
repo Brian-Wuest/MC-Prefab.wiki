@@ -1,6 +1,7 @@
-## [[Home]]
+# [[Home]]
 
 ## Structures
+
 1. [[Starting House|Starting House]]
 1. [[Warehouse|Warehouse]]
 1. [[Nether Gate]]
@@ -13,7 +14,8 @@
 1. [[Aqua Base]]
 1. [[Grassy Plain]]
 1. [[Magic Temple]]
-1. [[Moderate House]]
+1. [[Improved House]]
+1. [[Advanced House]]
 1. [[Bulldozer]]
 1. [[Watchtower]]
 1. [[Welcome Center]]
@@ -22,12 +24,13 @@
 1. [[Windmill]]
 1. [[Town Hall]]
 1. [[Workshop]]
-1. [[Starter Farm]]
-1. [[Moderate Farm]]
+1. [[Farm]]
+1. [Improved Farm] (./Moderate-Farm.dm)
 1. [[Advanced Farm]]
 1. [[Modern Buildings]]
 
 ## Items
+
 1. [[Compressed Chest|Compressed Chest]]
 1. [[Pile of Bricks]]
 1. [[Pallet of Bricks]]
@@ -38,7 +41,7 @@
 1. [[Coil of Lanterns]]
 1. [[Swift Blades]]
 1. [[Sickles]]
-1. [[Warehouse Upgrade]]
+1. [[Upgrade]]
 1. [[Food Storage]]
 
 ## Blocks
