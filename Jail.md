@@ -1,11 +1,13 @@
 # General Information
+
 This is a pre-made structure for housing those rough housing Pillagers.
 
-# Item Configuration
+## Item Configuration
+
 The item configuration is very straightforward and can be seen below.
 
 ![Item Config](images/jail.png)
 
-# Crafting
+## Crafting
 
-![Item Crafting](images/jail-recipe.png)
+![Item Crafting](images/jail_recipe.png)

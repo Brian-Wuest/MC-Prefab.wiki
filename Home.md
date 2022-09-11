@@ -1,4 +1,4 @@
-# Welcome to the MC-Prefab wiki!
+# Welcome to the MC-Prefab wiki
 
 ![The Banner](images/prefablogo_new.png)
 

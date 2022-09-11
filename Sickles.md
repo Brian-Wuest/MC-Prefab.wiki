@@ -1,9 +1,11 @@
 # General Information
+
 Sickles are a new tool for Minecraft. They are used to break up grass, flowers, leaves, and similar things in a large area around the initially broken block.
 
 Like all tools there are various tiers of sickles which the recipes are all shown below.
 
-# Crafting
+## Crafting
+
 The recipe for this item is very straight forward.
 
 Wooden Sickle

@@ -1,14 +1,17 @@
 # General Information
+
 This is a pre-made structure for making a building with which to place down another mineshaft. The mineshaft was originally introduced with the starting house and this building allows you to place another one.
 
 The building is very simple and provides the basic amenities needed after a journey of mining and fighting (if you found a cave full of monsters).
 
-# Item Configuration
+## Item Configuration
+
 The item configuration is very straightforward and can be seen below.
 
 ![Item Config](images/Mineshaft_Entrance_Gui.png)
 
-# Crafting
+## Crafting
+
 The recipe for this item is fairly cheap and should be obtainable early in the game.
 You will need the following:
 
@@ -17,9 +20,10 @@ You will need the following:
 - 2 - **[[Compressed Stone]]**
 - 4 - **[[Bundle of Timber]]**
 
-![Item Crafting](images/Mineshaft_Entrance_Crafting.png)
+![Item Crafting](images/mineshaft_entrance_recipe.png)
 
-# Structure Pictures
+## Structure Pictures
+
 This section contains some in-game screen shots of the Mineshaft Entrance.
 
 **Mineshaft Entrance Exterior:**

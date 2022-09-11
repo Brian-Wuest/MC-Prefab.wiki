@@ -1,9 +1,11 @@
 # General Information
+
 Swift Blades are a new Weapon for Minecraft. They are faster than regular swords but do slightly less damage. They can make it feel like the old-school combat again!
 
 Like all weapons/tools there are various tiers of sickles which the recipes are all shown below.
 
-# Crafting
+## Crafting
+
 The recipe for this item is basically the same as the regular sword recipe except the materials are at an angle.
 
 Wooden Swift Blade

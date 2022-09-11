@@ -1,3 +1,5 @@
+# Configuration Options
+
 This section contains details on the various configuration options for Prefab.
 
 Note: These configuration options are identical between the Forge and Fabric implementations.
@@ -26,16 +28,16 @@ Note: These configuration options are identical between the Forge and Fabric imp
   * **Note**: When this option is turned off any resources destroyed by the mineshaft are LOST!
 * Play Building Sound:
   * Determines if a sound will be played when making a prefab.
-
-
 * Recipes:
   * This is a group of options which determines if a recipe for a block or item are available.
   * Turn these options off if you want to provide the block/item in a different manner.
-
+* Structure Options:
+  * This group determines which options are available for blueprint items which contain multiple options.
+    * **Note**: Only blueprint items which contain more than one options will be shown here.
+      * If you want to disable an item which only has a single option, please use the "Recipes" section to disable the item recipe.
 * Chest Options:
   * These options are for the chest provided in the Starter House or Moderate House.
   * Turn various options off if you don't want players to have those items the first time they generate the associated prefab.
-
 * Starter House Options:
-  * This group of settings determines what can be included in the Starter/Moderate House when generated.
+  * This group of settings determines what can be included in the House/Improved House when generated.
   * This gives Mod Pack Authors more control over the content of the mod pack as certain options of the house can break the balance of the mod pack.

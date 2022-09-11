@@ -1,16 +1,19 @@
 # General Information
+
 This is a pre-made structure for making a building with a fence and an open area within the fence to defend.
 
 This building has multiple trap-doors functioning as windows so that players, dispensers or some other mod block can shoot out of them.
 
 There is a main floor and 2 floors above that and a flat and mostly open roof.
 
-# Item Configuration
+## Item Configuration
+
 The item configuration is very straightforward and can be seen below.
 
 ![Item Config](images/Defense_Bunker_GUI.png)
 
-# Crafting
+## Crafting
+
 The recipe for this item is fairly expensive and should be obtainable with enough effort.
 You will need the following:
 
@@ -19,9 +22,10 @@ You will need the following:
 - 1 - **[[String of Lanterns]]**
 - 5 - **Block of Iron**
 
-![Item Crafting](images/Defense_Bunker_Crafting.png)
+![Item Crafting](images/defense_bunker_recipe.png)
 
-# Structure Pictures
+## Structure Pictures
+
 This section contains some in-game screen shots of the Defense Bunker.
 
 Exterior 1:

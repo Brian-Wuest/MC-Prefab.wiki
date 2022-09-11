@@ -1,4 +1,5 @@
 # General Information
+
 This is an item intended to make villager-style houses. These buildings are very small and this item can be used up to 10 times before it breaks.
 
 Below are the styles available from this item. Pictures for these houses can be found at the end of the page.
@@ -9,47 +10,50 @@ Below are the styles available from this item. Pictures for these houses can be 
 1. **Blacksmith** - A cobblestone building with a flat stone slab roof. It comes with a furnace and a lava block with some iron gates.
 1. **Longhouse** - A larger house with a bed and a clay pot.
 
-# Item Configuration
+## Item Configuration
+
 The item configuration is very straightforward and can be seen below.
 
 ![Item Config](images/Villager_House_Gui.png)
 
-# Crafting
+## Crafting
+
 The recipe for this item is very cheap but should be obtainable by early game.
 You will need the following:
 
 - 3 - **[[Compressed Stone]]**
 - 6 - **[[Bundle of Timber]]**
 
-![Item Crafting](images/Villager_House_Crafting.png)
+![Item Crafting](images/villager_houses_recipe.png)
 
-# Structure Pictures
+## Structure Pictures
+
 This section contains some in-game screen shots of the Villager Houses.
 
-**Flat Roof:**
+### **Flat Roof:**
 
 ![Flat Roof](images/Villager_House_Flat.png)
 
-**Angled Roof:**
+### **Angled Roof:**
 
 ![Angled Roof](images/Villager_House_Angled_Roof.png)
 
-**Fenced Roof:**
+### **Fenced Roof:**
 
 ![Fenced Roof](images/Villager_House_Fenced_Roof.png)
 
-**Blacksmith:**
+### **Blacksmith:**
 
 ![Blacksmith](images/Villager_House_Blacksmith.png)
 
-**Blacksmith Interior:**
+### **Blacksmith Interior:**
 
 ![Blacksmith Interior](images/Villager_House_Blacksmith_Inside.png)
 
-**Longhouse:**
+### **Longhouse:**
 
 ![Longhouse](images/Villager_House_Long.png)
 
-**Longhouse Interior:**
+### **Longhouse Interior:**
 
 ![Longhouse Interior](images/Villager_House_Long_Inside.png)
