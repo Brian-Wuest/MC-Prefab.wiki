@@ -27,7 +27,6 @@
 23. [[Watchtower]]
 24. [[Welcome Center]]
 25. [[Windmill]]
-26. [[Workshop]]
 
 ## Items
 
