@@ -25,9 +25,9 @@
 1. [[Town Hall]]
 1. [[Workshop]]
 1. [[Farm]]
-1. [Improved Farm] (./wiki/Moderate-Farm.md)
-1. [[Advanced Farm]]
-1. [[Modern Buildings]]
+2. [[Improved Farm|Improved-Farm]]
+3. [[Advanced Farm]]
+4. [[Modern Buildings]]
 
 ## Items
 
