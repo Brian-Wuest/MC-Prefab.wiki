@@ -61,6 +61,7 @@
 14. [[Glass Slabs]]
 15. [[New Grass Blocks]]
 16. [[New Dirt Blocks]]
+17. [[Quartz-Crete]]
 
 ## For Modders
 
