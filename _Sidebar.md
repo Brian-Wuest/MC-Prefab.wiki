@@ -62,6 +62,8 @@
 15. [[New Grass Blocks]]
 16. [[New Dirt Blocks]]
 17. [[Quartz-Crete]]
+18. [[Dark Light Lamp]]
+19. [[Light Switch]]
 
 ## For Modders
 

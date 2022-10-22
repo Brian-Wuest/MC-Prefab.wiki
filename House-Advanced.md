@@ -30,3 +30,7 @@ This section contains some in-game screen shots of the Moderate House.
 ### **Workshop:**
 
 ![Workshop](images/house_advanced_workshop.png)
+
+### **Estate:**
+
+![Manor](images/house_advanced_estate.png)
