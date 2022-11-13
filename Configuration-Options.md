@@ -10,6 +10,7 @@ Note: These configuration options are identical between the Forge and Fabric imp
     * ModerateHouse
     * Nothing
       * Note: This is the value to use when you don't want players to get a starting item right away.
+* New Players get starting item: This option works with the "Starting Item" option to determine if any new players joining the world can get the starting item.
 * Include Spawners In Masher:
   * This option will make it so the monster spawners are not placed in the monster macher building. We don't know why someone wanted this...but they did so now we have an option for it!
 * Enable Structure Preview:
