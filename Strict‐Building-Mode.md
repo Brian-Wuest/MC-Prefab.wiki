@@ -1,0 +1,1 @@
+# Strict Building Mode (1.21.1 and later)
