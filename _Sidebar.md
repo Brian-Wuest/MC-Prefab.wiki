@@ -65,9 +65,10 @@
 18. [[Dark Light Lamp]]
 19. [[Light Switch]]
 
-## For Modders
+## For Modders and Modpack Developers
 
 1. [[Anti-Griefing]]
+2. [[Struct-Building Mode]]
 
 ## Configuration Option Details
 
