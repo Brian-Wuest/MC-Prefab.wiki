@@ -68,7 +68,7 @@
 ## For Modders and Modpack Developers
 
 1. [[Anti-Griefing]]
-2. [[Struct-Building Mode]]
+2. [[Strict-Building Mode]]
 
 ## Configuration Option Details
 
