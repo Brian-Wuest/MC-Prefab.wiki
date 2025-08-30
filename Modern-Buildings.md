@@ -64,6 +64,9 @@ See below for images of the various options for this building.
 
 ![Bank](images/modern_bank.png)
 
+### **Railway Station**
+<img width="536" height="300" alt="modern_railway_station" src="https://github.com/user-attachments/assets/c135e924-ad90-4cab-b7b7-700a0e1940ea" />
+
 ### **Tree House**
 
 ![Tree House](images/modern_tree_house.png)
