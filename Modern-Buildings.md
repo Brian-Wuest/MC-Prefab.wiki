@@ -70,5 +70,5 @@ See below for images of the various options for this building.
 
 ### **Walled Villa**
 
-![Walled Villa](<img width="536" height="300" alt="modern_walled_villa" src="https://github.com/user-attachments/assets/c02350f5-3d8b-4884-8d34-306a10b02f29" />)
+<img width="536" height="300" alt="modern_walled_villa" src="https://github.com/user-attachments/assets/c02350f5-3d8b-4884-8d34-306a10b02f29" />
 
