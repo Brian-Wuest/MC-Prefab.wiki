@@ -14,12 +14,10 @@ The blocks/items added by this mod can be found on the sidebar.
 
 Please note that the following pages are the only places we upload our versions to. We cannot guarentee what is in the mod files found on other sites.
 
-### Forge Version Link
+### CurseForge Link
 
 **[CurseForge Link](https://www.curseforge.com/minecraft/mc-mods/prefab)**
 
-### Fabric Version Links
-
-**[CurseForge Link](https://www.curseforge.com/minecraft/mc-mods/prefab-fabric)**
+### Modrinth Link
 
 **[Modrinth Link](https://modrinth.com/mod/prefab)**
