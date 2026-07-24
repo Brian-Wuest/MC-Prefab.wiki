@@ -12,7 +12,7 @@ The blocks/items added by this mod can be found on the sidebar.
 
 ## Links to main download pages
 
-Please note that the following pages are the only places we upload our versions to. We cannot guarentee what is in the mod files found on other sites.
+Please note that the following pages are the only places we upload our versions to. We cannot guarantee what is in the mod files found on other sites.
 
 ### CurseForge Link
 
